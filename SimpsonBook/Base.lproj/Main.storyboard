@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="ZT5-VT-RIc">
+    <device id="retina6_3" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="SimpsonBook" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="DTB-uc-KSx">
+                                <rect key="frame" x="0.0" y="178" width="402" height="628"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            </tableView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="DTB-uc-KSx" secondAttribute="trailing" id="D2j-a8-Kew"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="DTB-uc-KSx" secondAttribute="bottom" id="SyO-YU-fdw"/>
+                            <constraint firstItem="DTB-uc-KSx" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="aYR-Uf-I0O"/>
+                            <constraint firstItem="DTB-uc-KSx" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="oDH-Zl-bMt"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="XeT-9J-hmh"/>
+                    <connections>
+                        <outlet property="tableView" destination="DTB-uc-KSx" id="4en-6y-bSd"/>
+                        <segue destination="Zgi-wy-5ZS" kind="show" identifier="toDetailsVC" id="QJj-3g-f3K"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1063.3587786259541" y="90.845070422535215"/>
+        </scene>
+        <!--DetailsVC-->
+        <scene sceneID="1Nt-QZ-mFV">
+            <objects>
+                <viewController id="Zgi-wy-5ZS" customClass="detailsVC" customModule="SimpsonBook" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="eLc-FW-iz7">
+                        <rect key="frame" x="0.0" y="0.0" width="402" height="874"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Job Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="85v-YZ-i22">
+                                <rect key="frame" x="86" y="639" width="230" height="80"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="80" id="KYh-ur-Fxp"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Name Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ga2-Iv-IAa">
+                                <rect key="frame" x="86" y="542" width="230" height="80"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="80" id="XUN-4U-cq9"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="margeSimpson" translatesAutoresizingMaskIntoConstraints="NO" id="C7E-LT-M5X">
+                                <rect key="frame" x="36" y="178" width="330" height="300"/>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="FQO-ZQ-EZt"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="C7E-LT-M5X" firstAttribute="centerX" secondItem="eLc-FW-iz7" secondAttribute="centerX" id="3er-TX-C0U"/>
+                            <constraint firstItem="C7E-LT-M5X" firstAttribute="centerX" secondItem="Ga2-Iv-IAa" secondAttribute="centerX" id="Apb-fY-yO7"/>
+                            <constraint firstItem="Ga2-Iv-IAa" firstAttribute="leading" secondItem="FQO-ZQ-EZt" secondAttribute="leading" constant="86" id="C03-Ys-Awb"/>
+                            <constraint firstItem="FQO-ZQ-EZt" firstAttribute="bottom" secondItem="85v-YZ-i22" secondAttribute="bottom" constant="87" id="DXk-sU-INb"/>
+                            <constraint firstItem="C7E-LT-M5X" firstAttribute="top" secondItem="FQO-ZQ-EZt" secondAttribute="top" id="JvH-tQ-7vM"/>
+                            <constraint firstItem="Ga2-Iv-IAa" firstAttribute="trailing" secondItem="85v-YZ-i22" secondAttribute="trailing" id="VIT-ck-cdw"/>
+                            <constraint firstItem="85v-YZ-i22" firstAttribute="top" secondItem="Ga2-Iv-IAa" secondAttribute="bottom" constant="17" id="hKg-Zm-u7b"/>
+                            <constraint firstItem="C7E-LT-M5X" firstAttribute="leading" secondItem="FQO-ZQ-EZt" secondAttribute="leading" constant="36" id="pHP-Qy-e8g"/>
+                            <constraint firstItem="Ga2-Iv-IAa" firstAttribute="top" secondItem="C7E-LT-M5X" secondAttribute="bottom" constant="64" id="xn1-ZZ-75m"/>
+                            <constraint firstItem="Ga2-Iv-IAa" firstAttribute="leading" secondItem="85v-YZ-i22" secondAttribute="leading" id="zXt-pU-Q3C"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="xz7-Yx-Z73"/>
+                    <connections>
+                        <outlet property="imageView" destination="C7E-LT-M5X" id="sHT-jb-X1F"/>
+                        <outlet property="jobLabel" destination="85v-YZ-i22" id="AD0-PA-y3k"/>
+                        <outlet property="nameLabel" destination="Ga2-Iv-IAa" id="nTZ-br-gfY"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Xx6-FR-FQx" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1907.6335877862596" y="90.845070422535215"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="UQD-v1-Xzb">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="ZT5-VT-RIc" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="Qsi-M4-g4k">
+                        <rect key="frame" x="0.0" y="124" width="402" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="PpN-bO-iyS"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="1go-Sx-JxX" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="136.64122137404578" y="90.845070422535215"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="margeSimpson" width="250" height="386"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
